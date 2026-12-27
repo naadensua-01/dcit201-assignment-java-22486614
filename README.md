@@ -164,3 +164,7 @@ Explanation: Notification is abstract. It has methods with no body (getChannel()
 b. Why is Notification an abstract class? All notifications share data (recipient and message) and shared code (the getters and send()). An abstract class can hold these, while leaving the channel-specific methods for each subclass to write.
 
 c.Why is Schedulable an interface? Scheduling is an extra ability that only some notifications have. SMS and email can be scheduled, but push notifications cannot. A class can extend only one class, but it can also implement interfaces, so an interface suits an optional ability.
+
+
+DECLARATION
+I used AI to help understand some difficult aspects and also suggest some methods for testing and also some techniques in Java i havent learnt.
